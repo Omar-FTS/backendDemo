@@ -1,0 +1,20 @@
+app_type: "backend-only"
+tech_stack:
+  backend: "dotnet-aspnetcore-minimalapi"
+  frontend: null
+directories:
+  backend: "."
+commands:
+  start_backend: "dotnet run --project backendDemo.csproj"
+  start_frontend: null
+  syntax_check: "dotnet build backendDemo.csproj --nologo"
+  lint: null
+  test: "dotnet test backendDemo.sln --nologo"
+  type_check: null
+  build: "dotnet build backendDemo.csproj --nologo"
+  db_reset: null
+ports:
+  backend: 5013
+  frontend: null
+has_web_ui: false
+env_files: []
