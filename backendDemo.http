@@ -4,3 +4,6 @@ GET {{backendDemo_HostAddress}}/weatherforecast/
 Accept: application/json
 
 ###
+
+GET {{backendDemo_HostAddress}}/employees
+Accept: application/json
